@@ -1,0 +1,14 @@
+{
+  "name": "whooptag-signup-api",
+  "account_id": "824a520b4522454193695b656f99b5da",
+  "main": "server/signup.mjs",
+  "compatibility_date": "2026-12-10",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "RESEND_SEGMENT_ID": "769d073f-d0b2-4f12-9802-7038d6839895",
+    "ALLOWED_ORIGINS": "https://whooptag.co,https://www.whooptag.co"
+  }
+}
